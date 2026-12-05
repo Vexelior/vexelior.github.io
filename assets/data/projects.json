@@ -33,17 +33,6 @@
     "private": true
   },
   {
-    "name": "RetroSite",
-    "description": "A love letter to the 90s web: an informational site about 1990s web design and how it has changed, built the way a 1997 homepage was. Uses HTML 3.2, <FONT> tags, table layouts, frames, marquees, hit counters, a guestbook and a webring.",
-    "html_url": "https://github.com/Vexelior/RetroSite",
-    "homepage": "http://alexsandersontech.com/RetroSite/",
-    "language": "HTML",
-    "topics": [],
-    "stargazers_count": 0,
-    "pushed_at": "2026-10-26T14:57:44Z",
-    "private": false
-  },
-  {
     "name": "MetaLens",
     "description": "A small full-stack web app: upload any common image format and get its metadata back",
     "html_url": null,
